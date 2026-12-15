@@ -39,9 +39,9 @@ def cargar_sub_menu(menu, titulo):
     while True:
         mostrar_menu(menu, titulo)
         opcion = input('\nSeleccione una opción: ').strip()
-        if opcion == '0':
+        if opcion == '6':
             break
-        elif opcion in [str(n) for n in menu if n != 0]:
+        elif opcion in [str(n) for n in menu if n != 6]:
             yield opcion
         else:
             print('Opción ingresada no corresponde...\nIngrese nuevamente')
@@ -70,13 +70,13 @@ def menu_de_comentarios():
             case '2':
                 buscar_comentario()
             case '3':
-                listar_comentarios_post()
-            case '4':
                 nuevo_comentario()
-            case '5':
+            case '4':
                 modificar_comentario()
-            case '6':
+            case '5':
                 borrar_comentario()
+            case '7':
+                listar_comentarios_post()
 
 
 def menu_de_albums():
@@ -87,13 +87,13 @@ def menu_de_albums():
             case '2':
                 buscar_album()
             case '3':
-                listar_albums_usuario()
-            case '4':
                 nuevo_album()
-            case '5':
+            case '4':
                 modificar_album()
-            case '6':
+            case '5':
                 borrar_album()
+            case '7':
+                listar_albums_usuario()
 
 
 def menu_de_fotos():
@@ -104,13 +104,13 @@ def menu_de_fotos():
             case '2':
                 buscar_foto()
             case '3':
-                listar_fotos_album()
-            case '4':
                 nueva_foto()
-            case '5':
+            case '4':
                 modificar_foto()
-            case '6':
+            case '5':
                 borrar_foto()
+            case '7':
+                listar_fotos_album()
 
 
 def menu_de_todos():
@@ -121,13 +121,13 @@ def menu_de_todos():
             case '2':
                 buscar_todo()
             case '3':
-                listar_todos_usuario()
-            case '4':
                 nuevo_todo()
-            case '5':
+            case '4':
                 modificar_todo()
-            case '6':
+            case '5':
                 borrar_todo()
+            case '7':
+                listar_todos_usuario()
 
 
 def menu_de_usuarios():

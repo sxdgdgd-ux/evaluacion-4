@@ -7,6 +7,7 @@ from negocio.negocio_users import (
 
 def imprimir_usuario(usuario):
     direccion = usuario.get('address', {})
+    geo = direccion.get('geo', {})
     empresa = usuario.get('company', {})
     tabla = PrettyTable()
     tabla.field_names = ['Campo', 'Valor']
@@ -21,7 +22,11 @@ def imprimir_usuario(usuario):
     tabla.add_row(['suite', direccion.get('suite', '')])
     tabla.add_row(['city', direccion.get('city', '')])
     tabla.add_row(['zipcode', direccion.get('zipcode', '')])
+    tabla.add_row(['geo.lat', geo.get('lat', '')])
+    tabla.add_row(['geo.lng', geo.get('lng', '')])
     tabla.add_row(['company', empresa.get('name', '')])
+    tabla.add_row(['company.catchPhrase', empresa.get('catchPhrase', '')])
+    tabla.add_row(['company.bs', empresa.get('bs', '')])
     print(tabla)
 
 
@@ -37,8 +42,16 @@ def pedir_datos_usuario():
             'suite': pedir_texto('Suite'),
             'city': pedir_texto('Ciudad'),
             'zipcode': pedir_texto('Código postal'),
+            'geo': {
+                'lat': pedir_texto('Latitud'),
+                'lng': pedir_texto('Longitud'),
+            },
         },
-        'company': {'name': pedir_texto('Empresa')},
+        'company': {
+            'name': pedir_texto('Empresa'),
+            'catchPhrase': pedir_texto('Frase de la empresa'),
+            'bs': pedir_texto('Actividad de la empresa'),
+        },
     }
 
 

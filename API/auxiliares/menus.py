@@ -16,47 +16,47 @@ menu_posts = {
     3: 'Crear post',
     4: 'Actualizar post',
     5: 'Eliminar post',
-    0: 'Volver',
+    6: 'Volver al menú principal',
 }
 
 menu_comments = {
     1: 'Listar comentarios',
     2: 'Buscar comentario por id',
-    3: 'Listar comentarios de un post',
-    4: 'Crear comentario',
-    5: 'Actualizar comentario',
-    6: 'Eliminar comentario',
-    0: 'Volver',
+    3: 'Crear comentario',
+    4: 'Actualizar comentario',
+    5: 'Eliminar comentario',
+    6: 'Volver al menú principal',
+    7: 'Listar comentarios de un post',
 }
 
 menu_albums = {
     1: 'Listar álbumes',
     2: 'Buscar álbum por id',
-    3: 'Listar álbumes de un usuario',
-    4: 'Crear álbum',
-    5: 'Actualizar álbum',
-    6: 'Eliminar álbum',
-    0: 'Volver',
+    3: 'Crear álbum',
+    4: 'Actualizar álbum',
+    5: 'Eliminar álbum',
+    6: 'Volver al menú principal',
+    7: 'Listar álbumes de un usuario',
 }
 
 menu_photos = {
     1: 'Listar fotos',
     2: 'Buscar foto por id',
-    3: 'Listar fotos de un álbum',
-    4: 'Crear foto',
-    5: 'Actualizar foto',
-    6: 'Eliminar foto',
-    0: 'Volver',
+    3: 'Crear foto',
+    4: 'Actualizar foto',
+    5: 'Eliminar foto',
+    6: 'Volver al menú principal',
+    7: 'Listar fotos de un álbum',
 }
 
 menu_todos = {
     1: 'Listar tareas',
     2: 'Buscar tarea por id',
-    3: 'Listar tareas de un usuario',
-    4: 'Crear tarea',
-    5: 'Actualizar tarea',
-    6: 'Eliminar tarea',
-    0: 'Volver',
+    3: 'Crear tarea',
+    4: 'Actualizar tarea',
+    5: 'Eliminar tarea',
+    6: 'Volver al menú principal',
+    7: 'Listar tareas de un usuario',
 }
 
 menu_users = {
@@ -65,5 +65,5 @@ menu_users = {
     3: 'Crear usuario',
     4: 'Actualizar usuario',
     5: 'Eliminar usuario',
-    0: 'Volver',
+    6: 'Volver al menú principal',
 }
